@@ -2,6 +2,40 @@ package main
 
 import "fmt"
 
+type node struct{
+    data int
+    next *node
+}
+
+type linkedList struct{
+    head *node
+    length int
+}
+
+func (l *linkedList) prepend (n *node){
+    second := l.head
+    l.head = n
+    l.head.next = second
+    l.length++
+}
+
+func (l linkedList) printLinkedList(){
+    toPrint := l.head
+    for l.length != 0{
+        fmt.Printf("%d ", toPrint.data)
+        toPrint = toPrint.next
+        l.length--
+    }
+    fmt.Printf("\n")
+}
+
 func main() {
-    fmt.Println("Hello, Go!")
+    list := linkedList{}
+    node1 := &node{data:48}
+    node2 := &node{data:21}
+    node3 := &node{data:67}
+    list.prepend(node1)
+    list.prepend(node2)
+    list.prepend(node3)
+    list.printLinkedList()
 }
