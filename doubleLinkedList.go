@@ -32,13 +32,13 @@ func (l doubleLinkedList) printDoubleLinkedList(){
     fmt.Printf("\n")
 }
 
-func main() {
-    list := doubleLinkedList{}
-    doubleNode1 := &doubleNode{data:48}
-    doubleNode2 := &doubleNode{data:21}
-    doubleNode3 := &doubleNode{data:67}
-    list.prepend(doubleNode1)
-    list.prepend(doubleNode2)
-    list.prepend(doubleNode3)
-    list.printDoubleLinkedList()
-}
+// func main() {
+//     list := doubleLinkedList{}
+//     doubleNode1 := &doubleNode{data:48}
+//     doubleNode2 := &doubleNode{data:21}
+//     doubleNode3 := &doubleNode{data:67}
+//     list.prepend(doubleNode1)
+//     list.prepend(doubleNode2)
+//     list.prepend(doubleNode3)
+//     list.printDoubleLinkedList()
+// }
